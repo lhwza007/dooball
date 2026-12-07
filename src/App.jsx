@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { CalendarDays, ChevronRight, Menu, Search } from 'lucide-react'
-import bannerImage from './assets/banner.png'
+import bannerImage from './assets/banner2.jfif'
 import './App.css'
 import './polished.css'
 
@@ -31,7 +31,7 @@ function App() {
         </button>
         <a className="brand" href="#" aria-label="DoBall หน้าแรก">
           <span className="brand-ball">⚽</span>
-          <span>DO<span>BALL</span></span>
+          <span>DOO<span>BALL</span></span>
         </a>
         <nav className={menuOpen ? 'nav-links nav-links--open' : 'nav-links'}>
           <a className="active" href="#live">ดูบอลสด</a>
