@@ -14,7 +14,14 @@ function App() {
     { name: 'GoalDady', category: 'ทุกลีกยอดนิยม', status: 'ใช้งานได้', tags: ['ทั้งหมด'], url: 'https://www.gddlivenow.com/' },
     { name: 'Dooball66', category: 'ฟุตบอลนานาชาติ', status: 'ใช้งานได้', tags: ['แชมเปียนส์ลีก', 'นานาชาติ'], url: 'https://dooball66s.co/' },
     { name: 'ดูบอลฟรี', category: 'ซีรีย์ อา / ลีกเอิง', status: 'กำลังอัปเดต', tags: ['ซีรีย์ อา', 'ลีกเอิง'], url: 'https://dooballfree.online/' },
-    { name: 'MMN', category: 'ไทยลีก', status: 'ใช้งานได้', tags: ['ไทยลีก'], url: 'https://www.youtube.com/@MyMateNate' },
+    { name: 'ดูม่วน', category: 'ไทยลีก', status: 'ใช้งานได้', tags: ['ไทยลีก'], url: 'https://doomuan4.live/' },
+    { name: 'Dooballleague', category: 'ไทยลีก', status: 'ใช้งานได้', tags: ['ไทยลีก'], url: 'https://dooballleague.com/live.php' },
+    { name: 'AppDooball', category: 'ฟุตบอลนานาชาติ', status: 'ใช้งานได้', tags: ['แชมเปียนส์ลีก', 'นานาชาติ'], url: 'https://appdooball.com/' },
+    { name: 'Dooball Near', category: 'ฟุตบอลนานาชาติ', status: 'ใช้งานได้มั้ง', tags: ['แชมเปียนส์ลีก', 'นานาชาติ'], url: 'https://dooballnear.com/' },
+    { name: 'ดูบอลสดดด', category: 'ทุกลีกยอดนิยม', status: 'ใช้งานได้', tags: ['ทั้งหมด'], url: 'https://dooballsod7m.com/' },
+
+    { name: 'น้ำขึ้นให้รีบแตก!', category: 'ทุกลีกยอดนิยม', status: 'ใช้งานได้', tags: ['ทั้งหมด'], url: 'https://www.youtube.com/watch?v=P2SFP-SNW0g' },
+
   ]
 
   const filteredSites = useMemo(() => streamSites.filter((site) => {
