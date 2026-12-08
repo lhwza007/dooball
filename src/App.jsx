@@ -20,7 +20,7 @@ function App() {
     { name: 'Dooball Near', category: 'ฟุตบอลนานาชาติ', status: 'ใช้งานได้มั้ง', tags: ['แชมเปียนส์ลีก', 'นานาชาติ'], url: 'https://dooballnear.com/' },
     { name: 'ดูบอลสดดด', category: 'ทุกลีกยอดนิยม', status: 'ใช้งานได้', tags: ['ทั้งหมด'], url: 'https://dooballsod7m.com/' },
 
-    { name: 'น้ำขึ้นให้รีบแตก!', category: 'ทุกลีกยอดนิยม', status: 'ใช้งานได้', tags: ['ทั้งหมด'], url: 'https://www.youtube.com/watch?v=P2SFP-SNW0g' },
+    { name: 'น้ำขึ้นให้รีบแตก!', category: 'ทุกลีกยอดนิยม', status: 'ใช้งานได้', tags: ['ทั้งหมด'], url: 'https://www.youtube.com/watch?v=t-e2PAJAdG0' },
 
   ]
 
